@@ -5,3 +5,4 @@ A stock exchange matching engine in C++.
 cmake -B build && cmake --build build
 ./build/engine
 
+Status: Phase 0 complete.
