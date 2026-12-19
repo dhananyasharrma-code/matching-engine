@@ -2,3 +2,4 @@ build/
 .cache/
 *.o
 compile_commands.json
+src/output/
